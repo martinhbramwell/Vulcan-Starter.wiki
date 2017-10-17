@@ -4,20 +4,23 @@ This kit gives you all you need to quickly launch your own VulcanJS projects.
 
 ## Installation Overview
 
-If you already have Vulcan up & running then use the *Quick Install* version. The *Complete Install* steps will get you going on a freshly built Ubuntu desktop machine.
+If you already have Vulcan up & running then use the *Quick Install* version.
+The *Complete Install* steps will get you going on a freshly built Ubuntu desktop machine.
 
 ### Quick Install
 
+These steps assume an environment where you have already had Vulcan working.
+
 #### Step 1 - Preparation
 
-Edit these three shell variables to declare installation locations.
+Edit these three shell variables to declare installation locations ...
 
     # Specify where things should go
     export NEW_PROJECT_NAME="";   # a name for your new project
     export PROJECTS_DIRECTORY=""; # the installation path for your new project
     export VULCAN_HOME="";        # the path to the root of your Vulcan installation
 
-Verify that Vulcan is running correctly (on port 3033), then kill it.
+Verify that Vulcan is running correctly (on port 3033), then kill it ...
 
     # Run Vulcan so it pre-caches all its Meteor dependencies
     cd ${VULCAN_HOME};
@@ -26,34 +29,37 @@ Verify that Vulcan is running correctly (on port 3033), then kill it.
 
 #### Step 2 - Running
 
-Go get the starter kit
+Go get the starter kit ...
 
     # Clone Vulcan starter kit as your named project
     cd ${PROJECTS_DIRECTORY};
     git clone git@github.com:VulcanJS/Vulcan-Starter.git ${NEW_PROJECT_NAME}
 
-Initialize it.
+Initialize it ...
 
     # Install and pre-cache all of your named app's NodeJS dependencies
     cd ${NEW_PROJECT_NAME};
     meteor npm install
 
-Establish a link from your starter kit to Vulcan's packages
+Establish a link from your starter kit to Vulcan's packages ...
 
-    # Tell Meteor to refer to the Vulcan sister folder for packages that Vulcan supplies
+    # Tell Meteor to refer to Vulcan for the packages that it supplies
     export METEOR_PACKAGE_DIRS=../${VULCAN_HOME}/packages;
     echo "Vulcan's Meteor packages folder : ${METEOR_PACKAGE_DIRS}.";
 
-Check it works with a browser at http://localhost:3000 then kill it with &lt;ctrl-c>
+Check it works with a browser at http://localhost:3000 ...
 
     # Run your Vulcan project
     [ -f settings.json ] || cp sample_settings.json settings.json;
     meteor --port 3000 --settings settings.json
 
+Congrats! You just saved yourself months of work!  Take the rest of the day off!
 
 ### Complete Install
 
-These steps were tested Oct 15/2017, on an 8Gb Qemu/KVM virtual machine running Xubuntu Desktop 16.04 LTS.
+The steps below assume a machine that has not previously been used for software development.
+
+They were tested Oct 15/2017, on an 8Gb Qemu/KVM virtual machine running a freshly installed Xubuntu Desktop 16.04 LTS.
 Expect other environments to behave differently but, sufficiently similar that, adaptation should not be difficult.
 
 #### Step 1 - Preparation
