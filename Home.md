@@ -32,6 +32,7 @@ Verify that Vulcan is running correctly (on port 3033), then kill it ...
 Go get the starter kit ...
 
     # Clone Vulcan starter kit as your named project
+    mkdir -p ${PROJECTS_DIRECTORY};
     cd ${PROJECTS_DIRECTORY};
     git clone git@github.com:VulcanJS/Vulcan-Starter.git ${NEW_PROJECT_NAME}
 
@@ -44,7 +45,7 @@ Initialize it ...
 Establish a link from your starter kit to Vulcan's packages ...
 
     # Tell Meteor to refer to Vulcan for the packages that it supplies
-    export METEOR_PACKAGE_DIRS=../${VULCAN_HOME}/packages;
+    export METEOR_PACKAGE_DIRS=${VULCAN_HOME}/packages;
     echo "Vulcan's Meteor packages folder : ${METEOR_PACKAGE_DIRS}.";
 
 Check it works with a browser at http://localhost:3000 ...
