@@ -9,7 +9,7 @@ The *Complete Install* steps will get you going on a freshly built Ubuntu deskto
 
 ### Quick Install
 
-These steps assume an environment where you have already had Vulcan working.
+These steps assume an environment wherecu you have already had Vulcan working.
 
 #### Step 1 - Preparation
 
@@ -66,9 +66,10 @@ Note that, to use the scripts below, you **must already have** SSH access to Git
     export VULCAN_HOME="${PROJECTS_DIRECTORY}/Vulcan"; # the path to the root of your Vulcan installation
 
     # Prepare dependencies
-    sudo apt install -y git;             # Need git for managing your project's source code.
-    sudo apt install -y curl;            # Need curl to get the other stuff.
-    sudo apt install -y build-essential; # Need C++ build tools for fast bcrypt installation
+    sudo apt install -y git curl build-essential;
+    # Need git for managing your project's source code.
+    # Need curl to get the other stuff.
+    # Need C++ build tools for fast bcrypt installation
 
     # Install 'meteor'
     curl https://install.meteor.com/ | sh;
