@@ -100,9 +100,9 @@ Note that, to use the scripts below, you **must already have** SSH access to Git
 
     # Clone Vulcan core into its own folder and step into it
     git clone git@github.com:VulcanJS/Vulcan.git
-    cd ${VULCAN_HOME};
 
     # install and pre-cache all of Vulcan's NodeJS dependencies
+    cd ${VULCAN_HOME};
     meteor npm install;
 
 #### Step 2 - Test Vulcan installation
