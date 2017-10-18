@@ -9,7 +9,7 @@ The *Complete Install* steps will get you going on a freshly built Ubuntu deskto
 
 ### Quick Install
 
-These steps assume an environment wherecu you have already had Vulcan working.
+These steps assume an environment where you have already had Vulcan working.
 
 #### Step 1 - Preparation
 
@@ -31,7 +31,8 @@ Initialize it ...
 
     # Install and pre-cache all of your named app's NodeJS dependencies
     cd ${NEW_PROJECT_NAME};
-    meteor npm install
+    # meteor npm install --save cross-fetch;
+    meteor npm install;
 
 Establish a link from your starter kit to Vulcan's packages ...
 
@@ -129,7 +130,7 @@ Note that, to use the scripts below, you **must already have** SSH access to Git
     cp ${VULCAN_HOME}/.meteor/release ./.meteor;
 
     # install and pre-cache all of your named app's NodeJS dependencies
-    # meteor npm install --save-dev cross-fetch;
+    # meteor npm install --save cross-fetch;
     meteor npm install;
 
     # Tell Meteor to refer to the Vulcan sister folder for packages that Vulcan supplies
