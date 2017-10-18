@@ -126,10 +126,11 @@ Note that, to use the scripts below, you **must already have** SSH access to Git
     cd ${NEW_PROJECT_NAME};
 
     # Make sure your app uses the same Meteor release as Vulcan
-    cp ${VULCAN_HOME}/.meteor/release ./.meteor
+    cp ${VULCAN_HOME}/.meteor/release ./.meteor;
 
     # install and pre-cache all of your named app's NodeJS dependencies
-    meteor npm install
+    # meteor npm install --save-dev cross-fetch;
+    meteor npm install;
 
     # Tell Meteor to refer to the Vulcan sister folder for packages that Vulcan supplies
     export METEOR_PACKAGE_DIRS=../Vulcan/packages;
