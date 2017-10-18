@@ -56,7 +56,7 @@ Expect other environments to behave differently but, sufficiently similar that, 
 
 #### Critical prerequisite
 
-Note that, to use the scripts below, you **must already have** SSH access to GitHub.  You'll need that in any case for properly managing version control of your project.  Learn more at [GiHub Bootcamp : Set up git](https://help.github.com/articles/set-up-git/)
+Note that, to use the scripts below, you **must already have** SSH access to GitHub.  You'll need that in any case for properly managing version control of your project.  Learn more at [GiHub Bootcamp : Connecting to GitHub with SSH](https://help.github.com/articles/connecting-to-github-with-ssh/)
 
 #### Step 1 - Preparation
 
