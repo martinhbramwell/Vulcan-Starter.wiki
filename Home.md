@@ -20,15 +20,6 @@ Edit these three shell variables to declare installation locations ...
     export PROJECTS_DIRECTORY=""; # the installation path for your new project
     export VULCAN_HOME="";        # the path to the root of your Vulcan installation
 
-Verify that Vulcan is running correctly (on port 3033), then kill it ...
-
-    # Run Vulcan so it pre-caches all its Meteor dependencies
-    cd ${VULCAN_HOME};
-    [ -f settings.json ] || cp sample_settings.json settings.json;
-    meteor --port 3033 --settings settings.json;
-
-#### Step 2 - Running
-
 Go get the starter kit ...
 
     # Clone Vulcan starter kit as your named project
@@ -54,7 +45,7 @@ Check it works with a browser at http://localhost:3000 ...
     [ -f settings.json ] || cp sample_settings.json settings.json;
     meteor --port 3000 --settings settings.json
 
-Congrats! You just saved yourself months of work!  Take the rest of the day off!
+Congrats! You just gained a cornucopia of functionality you no longer have to develop yourself.  You've saved yourself months of work!  Take the rest of the day off!
 
 ### Complete Install
 
@@ -149,4 +140,5 @@ Note that, to use the scripts below, you **must already have** SSH access to Git
     # Run your Vulcan project
     [ -f settings.json ] || cp sample_settings.json settings.json;
     meteor --port 3000 --settings settings.json
+
 
